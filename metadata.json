@@ -1,0 +1,6 @@
+{
+  "name": "Onda",
+  "description": "Riconoscimento musicale in tempo reale da microfono con testi sincronizzati e cronologia locale.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
